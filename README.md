@@ -1,2 +1,2 @@
-# BilecikBLP101
-This repo is for my programming basics course. 
+# BLP101 - Programming Basics
+This repo is for my programming basics course.
